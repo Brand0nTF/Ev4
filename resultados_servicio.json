@@ -1,0 +1,162 @@
+{
+  "salud": {
+    "status_code": 200,
+    "respuesta": {
+      "estado": "ok",
+      "modelo": "modelo_int8.onnx",
+      "clases": [
+        "bueno",
+        "malo",
+        "neutro"
+      ]
+    }
+  },
+  "comentarios_ev3": [
+    {
+      "texto": "Me llegó el notebook con la pantalla rota, pésimo servicio",
+      "esperado": "malo",
+      "status_code": 200,
+      "respuesta": {
+        "clase": "bueno",
+        "probabilidades": {
+          "bueno": 0.9963,
+          "malo": 0.0034,
+          "neutro": 0.0003
+        }
+      }
+    },
+    {
+      "texto": "Las zapatillas son cómodas y livianas, volvería a comprarlas",
+      "esperado": "bueno",
+      "status_code": 200,
+      "respuesta": {
+        "clase": "bueno",
+        "probabilidades": {
+          "bueno": 0.997,
+          "malo": 0.0028,
+          "neutro": 0.0002
+        }
+      }
+    },
+    {
+      "texto": "El parlante suena normal, ni mejor ni peor que otros de su precio",
+      "esperado": "neutro",
+      "status_code": 200,
+      "respuesta": {
+        "clase": "neutro",
+        "probabilidades": {
+          "bueno": 0.001,
+          "malo": 0.0001,
+          "neutro": 0.9989
+        }
+      }
+    },
+    {
+      "texto": "Qué excelente la plancha, se quemó al segundo uso, gracias por nada",
+      "esperado": "malo",
+      "status_code": 200,
+      "respuesta": {
+        "clase": "malo",
+        "probabilidades": {
+          "bueno": 0.014,
+          "malo": 0.9851,
+          "neutro": 0.0009
+        }
+      }
+    },
+    {
+      "texto": "Tardó una eternidad en llegar pero la silla es muy firme y cómoda",
+      "esperado": "bueno",
+      "status_code": 200,
+      "respuesta": {
+        "clase": "bueno",
+        "probabilidades": {
+          "bueno": 0.9953,
+          "malo": 0.0042,
+          "neutro": 0.0005
+        }
+      }
+    }
+  ],
+  "entradas_invalidas": [
+    {
+      "caso": "texto_vacio",
+      "status_code": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "string_too_short",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "String should have at least 1 character",
+            "input": "",
+            "ctx": {
+              "min_length": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caso": "solo_espacios",
+      "status_code": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "value_error",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "Value error, El comentario no puede estar vacio ni contener solo espacios.",
+            "input": "    \t\n  ",
+            "ctx": {
+              "error": {}
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caso": "sin_campo_texto",
+      "status_code": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "missing",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "Field required",
+            "input": {
+              "comentario": "hola"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caso": "excede_1000_caracteres",
+      "status_code": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "string_too_long",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "String should have at most 1000 characters",
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "ctx": {
+              "max_length": 1000
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "entorno": {
+    "python": "3.12.10",
+    "sistema_operativo": "Windows 11 (10.0.26300)",
+    "procesador": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "tensorflow": "2.22.0",
+    "onnxruntime": "1.32.0",
+    "tf2onnx": "1.17.0",
+    "numpy": "2.5.5",
+    "warmup_reps": 30,
+    "bench_reps": 300,
+    "hilos_cpu": 1
+  },
+  "linea_base": {
+    "parametros_totales": 38851,
+    "accuracy": 0.9958333333333333,
+    "tamano_kb": 487.361328125,
+    "tamano_gzip_kb": 248.4169921875,
+    "lat_media_ms": 34.99770499921093,
+    "lat_p95_ms": 39.740595093462616
+  },
+  "tflite_float32": {
+    "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_float32.tflite",
+    "accuracy": 0.9958333333333333,
+    "tamano_kb": 162.234375,
+    "tamano_gzip_kb": 143.7353515625,
+    "lat_media_ms": 0.04587800009176135,
+    "lat_p95_ms": 0.05703996866941453
+  },
+  "tflite_dynamic_range": {
+    "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_dr.tflite",
+    "accuracy": 0.9958333333333333,
+    "tamano_kb": 53.8125,
+    "tamano_gzip_kb": 39.17578125,
+    "lat_media_ms": 0.04006466634261111,
+    "lat_p95_ms": 0.042009970638900995
+  },
+  "tflite_float16": {
+    "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_fp16.tflite",
+    "accuracy": 0.9958333333333333,
+    "tamano_kb": 87.703125,
+    "tamano_gzip_kb": 73.513671875,
+    "lat_media_ms": 0.042285333620384336,
+    "lat_p95_ms": 0.04369998350739479
+  },
+  "poda": {
+    "50": {
+      "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_podado_50.keras",
+      "acc_sin_ft": 0.9958333373069763,
+      "acc_con_ft": 0.9958333373069763,
+      "sparsity_matrices": 0.5,
+      "sparsity_total": 0.4981081568042007,
+      "tamano_kb": 487.212890625,
+      "tamano_gzip_kb": 192.431640625,
+      "lat_media_ms": 36.846460667050756,
+      "lat_p95_ms": 42.32708505587653
+    },
+    "80": {
+      "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_podado_80.keras",
+      "acc_sin_ft": 0.7583333253860474,
+      "acc_con_ft": 0.987500011920929,
+      "sparsity_matrices": 0.7999689954526664,
+      "sparsity_total": 0.7969421636508712,
+      "tamano_kb": 487.21484375,
+      "tamano_gzip_kb": 149.5224609375,
+      "lat_media_ms": 42.22443199949339,
+      "lat_p95_ms": 54.49031500611454
+    },
+    "95": {
+      "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_podado_95.keras",
+      "acc_sin_ft": 0.3333333432674408,
+      "acc_con_ft": 0.3333333432674408,
+      "sparsity_matrices": 0.9499534931789996,
+      "sparsity_total": 0.9463591670742065,
+      "tamano_kb": 178.62890625,
+      "tamano_gzip_kb": 20.94921875,
+      "lat_media_ms": 39.49416933387207,
+      "lat_p95_ms": 51.96033997926861
+    }
+  },
+  "onnx": {
+    "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo.onnx",
+    "accuracy": 0.9958333333333333,
+    "misma_clase_que_keras": true,
+    "max_diff_prob": 4.76837158203125e-07,
+    "tamano_kb": 156.681640625,
+    "tamano_gzip_kb": 141.5595703125,
+    "lat_media_ms": 0.05214033221515516,
+    "lat_p95_ms": 0.08032002369873228
+  },
+  "onnx_int8": {
+    "ruta": "D:\\INACAP\\SEMESTRE 8\\MACHINE\\Evaluacion4ML_entregable\\modelos\\modelo_int8.onnx",
+    "accuracy": 0.9958333333333333,
+    "misma_clase_que_keras": true,
+    "max_diff_prob": 0.031055599451065063,
+    "tamano_kb": 47.9111328125,
+    "tamano_gzip_kb": 34.859375,
+    "lat_media_ms": 0.060073667749141656,
+    "lat_p95_ms": 0.08553995285183193
+  }
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.docx
+*.zip
+modelos/modelo_podado_50.keras
+modelos/modelo_podado_80.keras
+modelos/modelo_podado_95.keras
+modelos/modelo_float32.tflite
+modelos/modelo_dr.tflite
+modelos/modelo_fp16.tflite
+modelos/modelo.onnx

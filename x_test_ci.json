@@ -1,0 +1,242 @@
+[
+  {
+    "texto": "El hervidor terminó encantándome aunque al principio no esperaba mucho",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La aspiradora duró exactamente un día, qué maravilla, felicitaciones a la fábrica",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La cafetera el soporte técnico nunca resolvió mi problema, muy mala atención",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La chaqueta gran calidad y muy fácil de usar desde el primer día",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La mochila llegó bien empacado, el producto en sí es del montón",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El celular es justo lo que buscaba, buen precio y buena terminación",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El teclado me sorprendió gratamente, esperaba menos por el precio",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El celular un acierto total, justo lo que necesitaba",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El ventilador un acierto total, justo lo que necesitaba",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La cafetera dejó de andar a los tres días a pesar de que el despacho fue puntual",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La cafetera es una maravilla, por lo que pagué vale totalmente la pena",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El parlante tiene el precio que corresponde, ni caro ni barato",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La silla es un producto que simplemente existe, ni lo recomiendo ni lo critico",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La silla gran calidad y muy fácil de usar desde el primer día",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El teclado superó mis expectativas, calidad muy buena",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El notebook un acierto total, justo lo que necesitaba",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La mochila presentó fallas desde el primer día de uso, lamento haberlo comprado",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El ventilador se ve lindo y llegó rápido, pero no funciona y nadie me ayuda",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La freidora de aire superó mis expectativas, calidad muy buena",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "Los audífonos es bastante regular, no destaca ni para bien ni para mal",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La plancha entrega un rendimiento promedio en relación con su precio",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La mesa gran calidad y muy fácil de usar desde el primer día",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El router terminó encantándome aunque al principio no esperaba mucho",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La licuadora llegó sucio, sin manual y con rayas, estoy muy molesto",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El teclado se ve lindo y llegó rápido, pero no funciona y nadie me ayuda",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El teclado no es gran cosa pero tampoco es malo, cumple lo justo",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El monitor entrega un rendimiento promedio en relación con su precio",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "Los audífonos está correcto aunque el envío fue lento, no sé si lo volvería a comprar",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "Los audífonos ni bueno ni malo, está dentro de lo esperado",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La chaqueta no es el más barato pero la calidad lo justifica totalmente",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La tablet producto de mala calidad, no vale lo que cuesta",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El velador no lo recomiendo para nada, una pérdida de dinero",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La plancha terrible experiencia, nunca más compro aquí",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La aspiradora es un producto que simplemente existe, ni lo recomiendo ni lo critico",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La freidora de aire pésima calidad, dejó de funcionar a los dos días",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La freidora de aire funciona de maravilla y agradezco el despacho tan rápido",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La tablet es correcto, aunque hay opciones similares en el mercado",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La polera sirve para salir del paso y cumple, nada más que agregar",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El parlante el soporte técnico nunca resolvió mi problema, muy mala atención",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La tablet llegó según lo acordado y el desempeño es aceptable",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El monitor tuve que devolverlo porque no encendía ni una vez",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "Los audífonos sigue como nuevo después de un mes usándolo todos los días",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "Los audífonos es un producto de alta calidad y superó claramente mis expectativas",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El celular esperaba algo mejor considerando el precio que pagué",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El notebook muy decepcionado, no es lo que se mostraba en la foto",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El monitor 100% recomendado, relación precio-calidad increíble",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La mochila producto de mala calidad, no vale lo que cuesta",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El router un acierto total, justo lo que necesitaba",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "El ventilador entrega un rendimiento promedio en relación con su precio",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El monitor entrega un rendimiento promedio en relación con su precio",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El ventilador presentó fallas desde el primer día de uso, lamento haberlo comprado",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El teclado salió pésimo, el dinero peor gastado del año",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El velador es correcto, aunque hay opciones similares en el mercado",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La licuadora me basta porque lo uso poco, no tengo mucho que opinar",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La mochila se ve lindo y llegó rápido, pero no funciona y nadie me ayuda",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "El hervidor duró exactamente un día, qué maravilla, felicitaciones a la fábrica",
+    "sentimiento": "malo"
+  },
+  {
+    "texto": "La silla producto estándar, similar a otros que he comprado antes",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "La silla quedé feliz con la compra, todo perfecto",
+    "sentimiento": "bueno"
+  },
+  {
+    "texto": "La tablet hace su trabajo, sin sorpresas positivas ni negativas",
+    "sentimiento": "neutro"
+  },
+  {
+    "texto": "El notebook llegó bien empacado, el producto en sí es del montón",
+    "sentimiento": "neutro"
+  }
+]
